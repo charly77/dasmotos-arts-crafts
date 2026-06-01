@@ -1,0 +1,52 @@
+h1 {
+    color: khaki;
+    font-size: 100px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    opacity: 0.7;
+    background-image: url('../images/Image\ 1.jpeg');
+    text-align: center;
+}
+
+h2 {
+    color: white;
+    
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    text-align: left;
+    background-color: rgb(106, 236, 106);
+}
+
+h3 {
+    
+    font-size: 23px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+    }
+
+p {
+    color: black;
+    font-size: 21px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    
+}
+
+.blue {
+    color: blue;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#lightcoral {
+    background-color: lightcoral;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#skyblue {
+    background-color: skyblue;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
